@@ -13,7 +13,8 @@ JOB_DESCRIPTIONS = {
     "Backend Developer": "java spring boot rest api sql microservices backend",
     "Frontend Developer": "react javascript html css frontend ui ux",
     "Data Analyst": "python pandas numpy sql data analysis visualization",
-    "DevOps Engineer": "docker kubernetes aws ci cd linux deployment"
+    "DevOps Engineer": "docker kubernetes aws ci cd linux deployment",
+    "Java Full Stack":"java spring boot rest api sql microservices backend react javascript html css frontend ui ux fullstack"
 }
 
 SKILLS = ["java", "python", "sql", "spring", "docker", "aws"]
